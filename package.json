@@ -1,0 +1,46 @@
+{
+  "name": "@m4riok/pi-tp-usage",
+  "version": "0.1.0",
+  "description": "Pi extension for Vercel Token Pass usage",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/m4riok/pi-tp-usage.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "index.ts",
+    "src/",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "pi-package"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "dependencies": {
+    "proper-lockfile": "^4.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/proper-lockfile": "^4.1.4",
+    "typescript": "^5.8.3"
+  }
+}
